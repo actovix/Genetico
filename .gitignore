@@ -1,0 +1,5 @@
+/Genetico/bin/Release/net8.0/*.*
+/Genetico/bin/Release/net8.0/win-*
+/.vs
+/Genetico/bin/Debug
+/Genetico/obj
